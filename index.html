@@ -25,11 +25,11 @@
 <h2>What is collected</h2>
 <ul>
   <li><strong>Your work account.</strong> Your company Google sign-in is used to confirm you are a staff member, which tells the company which work account the activity belongs to.</li>
-  <li><strong>Steps in AppFolio.</strong> The type of screen you are on (for example, work orders or leases), the ID number of the record you are viewing, how long you spend there, and actions such as clicking a button, moving between screens, focusing, editing, or submitting a form, and scrolling.</li>
+  <li><strong>Steps in AppFolio.</strong> The type of screen you are on (for example, work orders or leases), the ID number of the record you are viewing, how long you spend there, and actions such as clicking a button, moving between screens, submitting a form, or running a search.</li>
   <li><strong>Standard screen labels.</strong> Reviewed AppFolio controls can produce standard labels from a fixed catalog, such as "Save".</li>
-  <li><strong>Actions in Slack and Gmail.</strong> Only the kind of action, such as composing, sending, replying, opening a thread, switching channels, or searching.</li>
-  <li><strong>Actions in Google Docs, Sheets and Drive, and Retool.</strong> Supported action types and general screen types, such as opening a file or using a sharing control. In reviewed editors it may record that an edit occurred.</li>
-  <li><strong>Timing.</strong> When actions happen, active time on AppFolio pages, and AppFolio idle gaps. It can also count time on excluded AppFolio screens without recording their details.</li>
+  <li><strong>Timing.</strong> When actions happen and active time on AppFolio pages.</li>
+  <li><strong>Excluded screens.</strong> The extension can count time spent on excluded AppFolio screens without recording their details.</li>
+  <li><strong>Other work apps.</strong> Nothing is recorded in Gmail, Slack, Google Docs, Sheets, Drive, or Retool in this version, even where the company has configured them.</li>
 </ul>
 
 <h2>What is not collected</h2>
@@ -49,14 +49,14 @@
 <h2>When it runs</h2>
 <ul>
   <li>Only in a Chrome profile signed in with a company (hellorents.com) account.</li>
-  <li>Only on the work apps configured by the company.</li>
+  <li>Only on the company AppFolio instance when configured by the company.</li>
   <li>Only during the work hours and dates configured by the company. Shift hours use Denver time for all staff.</li>
   <li>Only in the tab you are actively using. It pauses when the computer is idle.</li>
 </ul>
 <p>The extension's popup shows whether recording is on, and lets you pause it for 30 minutes.</p>
 
 <h2>Where it is stored</h2>
-<p>Recorded steps are held briefly in the browser and then sent over an encrypted connection to systems controlled by Hello Management.</p>
+<p>Recorded steps are held in the browser until they are sent over an encrypted connection to systems controlled by Hello Management. This usually takes a few minutes. A step that cannot be sent is held for up to 7 days and then deleted from the browser.</p>
 
 <h2>Sharing</h2>
 <p>The information is not sold. It is not shared with third parties, other than service providers that host company systems on the company's behalf.</p>
